@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Tic-Tac-Toe</h1>
+      <div class="controls">
+        <div class="scoreboard">
+          <div class="score" id="scoreX">X: 0</div>
+          <div class="score" id="scoreT">Tie: 0</div>
+          <div class="score" id="scoreO">O: 0</div>
+        </div>
+        <button class="btn" id="restart">Restart</button>
+      </div>
+    </header>
+
+    <div class="status" id="status">Turn: <strong id="turn">X</strong></div>
+
+    <section class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </section>
+
+    <footer>
+      <p>Click a cell to play — Two players</p>
+    </footer>
+  </main>
+
+  <script src="inde.js"></script>
+</body>
+</html>
+
